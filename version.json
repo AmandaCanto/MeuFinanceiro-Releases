@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.28.11",
+  "versionCode": 61,
+  "versionName": "1.28.12",
   "mandatory": false,
-  "minSupportedVersionCode": 59,
+  "minSupportedVersionCode": 60,
   "changelog": "Nova versão disponível com correções e melhorias.",
-  "apkUrl": "https://raw.githubusercontent.com/AmandaCanto/MeuFinanceiro-Releases/main/MeuFinanceiro-v1.28.11.apk"
+  "apkUrl": "https://raw.githubusercontent.com/AmandaCanto/MeuFinanceiro-Releases/main/MeuFinanceiro-v1.28.12.apk"
 }
